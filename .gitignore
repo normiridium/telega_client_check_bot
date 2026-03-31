@@ -1,0 +1,16 @@
+# binaries
+olya-protiv-telegi
+
+# env/secrets
+.env
+
+# local db
+bot.db
+bot.db-shm
+bot.db-wal
+
+# editor/system
+.DS_Store
+.idea/
+.vscode/
+telega_client_check_bot
